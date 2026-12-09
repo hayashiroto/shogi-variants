@@ -13,3 +13,5 @@
 - 2026-12-09 20:0x 元リポジトリから読み取った設計要素: src/render/palette.ts（盤 #e6b877／駒木 #f6dfae／格子 #3b2614／最終手 #ffb52e／先手青 #3d7bff・後手コーラル #ff6b5e）、src/render/render.css の駒形 clip-path（五角形 polygon）と勝敗スタンプ演出、index.html のダーク基調 #2b2d33 とフォント（M PLUS Rounded 1c／Shippori Mincho B1）
 - 2026-12-09 20:1x v2実装: index.html（CSS内蔵）＋app.js を全面刷新。木目調9x9盤・五角形の駒・座標・星、選択／移動可能／取れる／パスのハイライト、最終手ハイライト、王手表示、勝敗スタンプ、自前シンセの駒音。ロジック shogi.js は v1 のまま
 - 2026-12-09 20:1x 検証: Nodeテスト15件全合格。headless Chromium でスクリーンショット撮影し目視確認（デスクトップ1280px／スマホ390px／タッチダウン390px）— 盤は9x9格子で崩れなし、ボールは5五に表示。保存先 v2-shots/
+- 2026-12-09 20:0x GitHub push: hayashiroto/shogi-variants へ v2 を push（commit b7d7ee1a483011c8dfc5812e1961c6c47631ea67、API読み戻し一致）
+- 2026-12-09 20:0x WebFileBin差し替え: upload-folder --overwrite で shogi-variants（5ファイル）を差し替え完了。公開URL（/index.html）で新版 16,824バイト・HTTP 200 を確認（当初 VM プロキシのキャッシュが旧版を返したが、後に新版に切り替わったことを再取得で確認。独立クローラ取得でも v2 の画面構成を確認）
