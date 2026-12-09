@@ -1,7 +1,7 @@
 import assert from 'node:assert';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-const S = require('../shogi.js');
+const S = require('../site/shogi.js');
 let n=0; const ok=(name,fn)=>{ fn(); n++; console.log('ok',n,'-',name); };
 
 function bare(mode){

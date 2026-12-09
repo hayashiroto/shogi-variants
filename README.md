@@ -2,7 +2,14 @@
 
 ブラウザでそのまま遊べる静的Webアプリ（ビルド不要・依存ライブラリなし）。`index.html` を開くだけで遊べます。ローカル2人対戦専用です。
 
-土台の着想: [masayaasd/ikkiuchi-shogi](https://github.com/masayaasd/ikkiuchi-shogi)（フォーク: hayashiroto/ikkiuchi-shogi）。本作は将棋エンジンから新規実装しています。
+土台: [masayaasd/ikkiuchi-shogi](https://github.com/masayaasd/ikkiuchi-shogi)（フォーク: hayashiroto/ikkiuchi-shogi）。
+
+## v2（2026-12-09 作り直し）
+v1 は盤の描画が崩れていたため、元リポジトリのソースを読み取り専用で読み、その設計を静的実装へ移植して作り直しました。活用した要素（元リポジトリのファイル名）:
+- `src/render/palette.ts`: 配色（盤 #e6b877、駒木 #f6dfae、格子線 #3b2614、駒台 #bd844a、最終手ハイライト #ffb52e、取る #ff2d3a、背景 #2b2d33、先手チーム色 #3d7bff／後手 #ff6b5e）
+- `src/render/render.css`: 駒の五角形 clip-path（polygon(50% 0, 86% 20%, 100% 100%, 0 100%, 14% 20%)）、駒の木目グラデーション、勝敗スタンプ演出の見た目
+- `index.html`: ダーク基調とフォント選択（M PLUS Rounded 1c／Shippori Mincho B1）
+元リポジトリは three.js + TypeScript の3Dアプリのため、コードそのものの流用ではなく設計の移植です。元のスクリプト・バイナリは実行していません。将棋ロジック（shogi.js）とルールは v1 のままです。CSS は index.html 内蔵にし、外部CSSの読み込み失敗で盤が崩れる事故を防いでいます。
 
 ## 遊び方
 - 画面上部のボタンで2ゲームを切り替えます。
