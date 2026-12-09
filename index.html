@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>融合将棋／タッチダウン将棋</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>融合将棋 ／ タッチダウン将棋</h1>
+<div class="modes">
+<button data-mode="fusion" class="active">融合将棋</button>
+<button data-mode="touchdown">タッチダウン将棋</button>
+</div></header>
+<main>
+<section class="panel">
+<h2 id="modeLabel">融合将棋</h2>
+<p id="turn" class="turn"></p>
+<div id="goteHand" class="hand"></div>
+<div id="board" class="board"></div>
+<div id="senteHand" class="hand"></div>
+<div id="promoBox" style="display:none" class="promo">
+成りますか？
+<button id="promoPromote">成る</button><button id="promoKeep">成らない</button>
+</div>
+<div class="row"><button id="resign">投了</button><button id="reset">最初から</button></div>
+<p id="ballInfo"></p>
+</section>
+<aside class="panel side">
+<div id="fusionPanel">
+<h3>融合（1手使います）</h3>
+<p id="fusionInfo"></p>
+<div class="fuseGrid">
+<button data-fuse="kyo"></button><button data-fuse="kei"></button>
+<button data-fuse="gin"></button><button data-fuse="kin"></button>
+<button data-fuse="ka"></button><button data-fuse="hi"></button>
+</div>
+<p class="small">毎ターン開始時に歩を1枚もらえます（初手前は除く・上限18）。</p>
+</div>
+<h3>遊び方</h3>
+<ul class="small">
+<li>自分の駒をクリック→光ったマスへ移動。持駒はクリックしてから打てます。</li>
+<li>タッチダウン: 5五のボールを拾い、相手陣地の最奥段まで運べば勝ち。保持駒を選ぶと味方へのパス先が光ります。保持駒が取られると、取った駒が保持者になります。</li>
+<li>ローカル2人対戦専用です。</li>
+</ul>
+<h3>棋譜メモ</h3><ul id="log"></ul>
+</aside>
+</main>
+<script src="shogi.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#f3ead8;color:#222;margin:0;padding:16px}
+header{text-align:center}h1{margin:4px 0}.modes button,.row button,.handPiece,.fuseGrid button,.promo button{padding:8px 14px;margin:4px;border-radius:8px;border:1px solid #8a6d3b;background:#fff8ea;cursor:pointer;font-size:15px}
+.modes button.active{background:#8a6d3b;color:#fff}
+main{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.panel{background:#fffdf6;border:1px solid #d8c9a3;border-radius:12px;padding:14px}
+.side{max-width:320px}.turn{font-weight:700;font-size:18px}
+.board{display:grid;grid-template-columns:repeat(9,52px);gap:2px;background:#b08945;padding:6px;border-radius:8px}
+.cell{width:52px;height:52px;background:#f7dfae;border:1px solid #a67c3d;position:relative;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cell.target{background:#bfe3a8}.cell.passTarget{background:#a8cdf0}.cell.sel{background:#ffd54f}.cell.carrier{outline:3px solid #e53935}
+.piece{font-size:20px;font-weight:700;writing-mode:vertical-rl}
+.piece.gote{transform:rotate(180deg)}.piece.promoted{color:#c62828}
+.ball{position:absolute;right:1px;bottom:1px;background:#e53935;color:#fff;border-radius:50%;width:20px;height:20px;font-size:12px;display:flex;align-items:center;justify-content:center}
+.hand{min-height:40px;margin:6px 0}.handPiece.sel{background:#ffd54f}
+.small{font-size:13px;line-height:1.6}.fuseGrid{display:grid;grid-template-columns:1fr 1fr}
+button:disabled{opacity:.4;cursor:default}
+@media(max-width:560px){.board{grid-template-columns:repeat(9,36px)}.cell{width:36px;height:36px}.piece{font-size:14px}}
